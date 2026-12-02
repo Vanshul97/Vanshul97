@@ -45,6 +45,7 @@
 | 🔧 | [fix(queryBuilder): quote aggregate aliases that are not plain identifiers](https://github.com/grafana/clickhouse-datasource/pull/2390) | clickhouse-datasource |
 | 🔧 | [fix(ast): keep names that contain default or settings intact](https://github.com/grafana/clickhouse-datasource/pull/2382) | clickhouse-datasource |
 | 🔧 | [fix(macros): accept day and week intervals in $__timeGroup](https://github.com/grafana/clickhouse-datasource/pull/2336) | clickhouse-datasource |
+| 🔧 | [fix(logs): show a notice when the logs builder has no columns to query](https://github.com/grafana/clickhouse-datasource/pull/2309) | clickhouse-datasource |
 | 🔧 | [fix(rendering): escape the dashboard UID in get_panel_image render URLs](https://github.com/grafana/mcp-grafana/pull/1714) | mcp-grafana |
 | 🔧 | [fix(alerting): escape the rule UID in get_alert_rule_versions requests](https://github.com/grafana/mcp-grafana/pull/1713) | mcp-grafana |
 | 🔧 | [fix(incident): require title, severity and roomPrefix in create_incident](https://github.com/grafana/mcp-grafana/pull/1712) | mcp-grafana |
