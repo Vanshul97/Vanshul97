@@ -63,6 +63,9 @@
 | 🔧 | [fix(time): start end-only query ranges an hour before the end](https://github.com/grafana/mcp-grafana/pull/1674) | mcp-grafana |
 | 🔧 | [fix(prometheus): reject negative limit in label name and value listing](https://github.com/grafana/mcp-grafana/pull/1673) | mcp-grafana |
 | 🔧 | [fix(dashboard): include row-nested panels in get_dashboard_summary](https://github.com/grafana/mcp-grafana/pull/1672) | mcp-grafana |
+| 🔧 | [feat(processor): add additional_identifiers to set spec.identifiers from config](https://github.com/grafana/backstage-plugin-grafana-catalog/pull/252) | grafana-catalog |
+| 🔧 | [fix: log a repeated rejection once at error](https://github.com/grafana/backstage-plugin-grafana-catalog/pull/249) | grafana-catalog |
+| 🔧 | [fix: remove unused plugin-catalog-backend dependency](https://github.com/grafana/backstage-plugin-grafana-catalog/pull/246) | grafana-catalog |
 | 🔧 | [fix: match a list field in an allow filter when any item matches](https://github.com/grafana/backstage-plugin-grafana-catalog/pull/237) | grafana-catalog |
 | 🔧 | [fix: don't throw on entities missing a field named in an allow filter](https://github.com/grafana/backstage-plugin-grafana-catalog/pull/236) | grafana-catalog |
 | 🔧 | [fix: log a failed update once and ask for a missing object once](https://github.com/grafana/backstage-plugin-grafana-catalog/pull/229) | grafana-catalog |
