@@ -42,6 +42,8 @@
 | 🔧 | [feat(queryBuilder): bucket DateTime64 time columns with $__timeInterval_ms in aggregate time series](https://github.com/grafana/clickhouse-datasource/pull/2301) | clickhouse-datasource |
 | 🔧 | [fix(dashboard): resolve library panels in panel query tools](https://github.com/grafana/mcp-grafana/pull/1611) | mcp-grafana |
 | 🔧 | [fix: retry logs config schema fetch after Save & test](https://github.com/grafana/clickhouse-datasource/pull/2308) | clickhouse-datasource |
+| 🔧 | [fix(macros): round fractional-second intervals up in $__timeInterval and $__interval_s](https://github.com/grafana/clickhouse-datasource/pull/2488) | clickhouse-datasource |
+| 🔧 | [fix(settings): parse a string port as decimal](https://github.com/grafana/clickhouse-datasource/pull/2471) | clickhouse-datasource |
 | 🔧 | [fix(queryBuilder): quote aggregate aliases that are not plain identifiers](https://github.com/grafana/clickhouse-datasource/pull/2390) | clickhouse-datasource |
 | 🔧 | [fix(ast): keep names that contain default or settings intact](https://github.com/grafana/clickhouse-datasource/pull/2382) | clickhouse-datasource |
 | 🔧 | [fix(macros): keep dollar signs in $__conditionalAll conditions](https://github.com/grafana/clickhouse-datasource/pull/2381) | clickhouse-datasource |
@@ -64,6 +66,7 @@
 | 🔧 | [fix(prometheus): reject negative limit in label name and value listing](https://github.com/grafana/mcp-grafana/pull/1673) | mcp-grafana |
 | 🔧 | [fix(dashboard): include row-nested panels in get_dashboard_summary](https://github.com/grafana/mcp-grafana/pull/1672) | mcp-grafana |
 | 🔧 | [feat(processor): add additional_identifiers to set spec.identifiers from config](https://github.com/grafana/backstage-plugin-grafana-catalog/pull/252) | grafana-catalog |
+| 🔧 | [fix(processor): cache a snapshot of the entity so unchanged entities are skipped](https://github.com/grafana/backstage-plugin-grafana-catalog/pull/250) | grafana-catalog |
 | 🔧 | [fix: log a repeated rejection once at error](https://github.com/grafana/backstage-plugin-grafana-catalog/pull/249) | grafana-catalog |
 | 🔧 | [fix: remove unused plugin-catalog-backend dependency](https://github.com/grafana/backstage-plugin-grafana-catalog/pull/246) | grafana-catalog |
 | 🔧 | [fix: match a list field in an allow filter when any item matches](https://github.com/grafana/backstage-plugin-grafana-catalog/pull/237) | grafana-catalog |
