@@ -42,6 +42,7 @@
 | 🔧 | [feat(queryBuilder): bucket DateTime64 time columns with $__timeInterval_ms in aggregate time series](https://github.com/grafana/clickhouse-datasource/pull/2301) | clickhouse-datasource |
 | 🔧 | [fix(dashboard): resolve library panels in panel query tools](https://github.com/grafana/mcp-grafana/pull/1611) | mcp-grafana |
 | 🔧 | [fix: retry logs config schema fetch after Save & test](https://github.com/grafana/clickhouse-datasource/pull/2308) | clickhouse-datasource |
+| 🔧 | [fix(query-builder): keep the LIMIT of a query a whole number](https://github.com/grafana/clickhouse-datasource/pull/2511) | clickhouse-datasource |
 | 🔧 | [fix(migration): ignore v3 builder options that are not arrays](https://github.com/grafana/clickhouse-datasource/pull/2510) | clickhouse-datasource |
 | 🔧 | [fix(macros): round fractional-second intervals up in $__timeInterval and $__interval_s](https://github.com/grafana/clickhouse-datasource/pull/2488) | clickhouse-datasource |
 | 🔧 | [fix(settings): parse a string port as decimal](https://github.com/grafana/clickhouse-datasource/pull/2471) | clickhouse-datasource |
