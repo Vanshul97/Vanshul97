@@ -44,6 +44,7 @@
 | 🔧 | [fix: retry logs config schema fetch after Save & test](https://github.com/grafana/clickhouse-datasource/pull/2308) | clickhouse-datasource |
 | 🔧 | [fix(query-builder): keep the LIMIT of a query a whole number](https://github.com/grafana/clickhouse-datasource/pull/2511) | clickhouse-datasource |
 | 🔧 | [fix(migration): ignore v3 builder options that are not arrays](https://github.com/grafana/clickhouse-datasource/pull/2510) | clickhouse-datasource |
+| 🔧 | [fix(query-builder): keep decimal and boolean values when reading SQL back](https://github.com/grafana/clickhouse-datasource/pull/2508) | clickhouse-datasource |
 | 🔧 | [fix(macros): round fractional-second intervals up in $__timeInterval and $__interval_s](https://github.com/grafana/clickhouse-datasource/pull/2488) | clickhouse-datasource |
 | 🔧 | [fix(settings): parse a string port as decimal](https://github.com/grafana/clickhouse-datasource/pull/2471) | clickhouse-datasource |
 | 🔧 | [fix(queryBuilder): quote aggregate aliases that are not plain identifiers](https://github.com/grafana/clickhouse-datasource/pull/2390) | clickhouse-datasource |
